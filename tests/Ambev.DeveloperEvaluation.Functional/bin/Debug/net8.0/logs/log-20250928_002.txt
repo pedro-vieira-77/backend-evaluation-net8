@@ -1,0 +1,6 @@
+2025-09-28 17:15:51.772 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 275
+2025-09-28 17:15:51.816 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 43.8322ms
+2025-09-28 17:15:51.819 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/sales - application/json; charset=utf-8 247
+2025-09-28 17:15:51.954 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/sales - 201 null application/json; charset=utf-8 134.9685ms
+2025-09-28 17:15:51.955 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost/api/sales/b07db007-0a0e-43cd-ba6c-41731532d1f7 - null null
+2025-09-28 17:15:52.003 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost/api/sales/b07db007-0a0e-43cd-ba6c-41731532d1f7 - 200 null application/json; charset=utf-8 47.4258ms

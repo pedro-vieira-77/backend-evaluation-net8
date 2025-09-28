@@ -1,0 +1,1016 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="423573c3-012d-491a-8874-314371016990" name="DELL@ITTOFG-IS7-PC00 2025-09-27 15:30:49" runUser="ITTOFG-IS7-PC00\DELL" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-09-27T15:30:49.0394462-03:00" queuing="2025-09-27T15:30:49.0394466-03:00" start="2025-09-27T15:30:45.6458857-03:00" finish="2025-09-27T15:30:49.5245091-03:00" />
+  <TestSettings name="default" id="6789709d-9df3-45c5-b9b4-7371065408d3">
+    <Deployment runDeploymentRoot="DELL_ITTOFG-IS7-PC00_2025-09-27_15_30_49" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="7482da2b-8388-4fea-8bd2-8d4b5d6bc141" testId="7a35f885-b34b-3cfb-33a3-8bbd5e5fa00e" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Empty_Products" computerName="ITTOFG-IS7-PC00" duration="00:00:00.2612859" startTime="2025-09-27T15:30:49.0039826-03:00" endTime="2025-09-27T15:30:49.0039828-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7482da2b-8388-4fea-8bd2-8d4b5d6bc141">
+      <Output>
+        <ErrorInfo>
+          <Message>Expected response.StatusCode to be HttpStatusCode.BadRequest {value: 400}, but found HttpStatusCode.Created {value: 201}.</Message>
+          <StackTrace>   at FluentAssertions.Execution.XUnit2TestFramework.Throw(String message)&#xD;
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)&#xD;
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)&#xD;
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)&#xD;
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)&#xD;
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)&#xD;
+   at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Empty_Products() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 373&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="337b468c-905a-4100-96ae-8c0eb64377f1" testId="ce2e9040-1c5b-6f15-b97c-da9d0b370600" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Update_Cart_Successfully" computerName="ITTOFG-IS7-PC00" duration="00:00:00.2285876" startTime="2025-09-27T15:30:49.4495336-03:00" endTime="2025-09-27T15:30:49.4495339-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="337b468c-905a-4100-96ae-8c0eb64377f1">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method764(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Update_Cart_Successfully() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 195&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method765(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method764(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4ca1ae36-5892-4647-b2ae-823de0a797cf" testId="3a136a98-ef27-1437-0506-5ce0f520d4ed" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Create_Cart_Successfully" computerName="ITTOFG-IS7-PC00" duration="00:00:01.5079838" startTime="2025-09-27T15:30:47.7335626-03:00" endTime="2025-09-27T15:30:47.7335760-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ca1ae36-5892-4647-b2ae-823de0a797cf">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method487(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Create_Cart_Successfully() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 103&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method488(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method487(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="24d10f36-20d9-4075-adb5-3fbc980615ac" testId="5fe0d35d-9ef9-07f6-5ed5-07e80f1a7923" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Paginated_Results" computerName="ITTOFG-IS7-PC00" duration="00:00:00.3517518" startTime="2025-09-27T15:30:48.4413384-03:00" endTime="2025-09-27T15:30:48.4413386-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="24d10f36-20d9-4075-adb5-3fbc980615ac">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method589(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Paginated_Results() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 338&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method590(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method589(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2fde06cc-d5f8-4451-9b6f-d120ceb0489f" testId="b09782d6-bdaa-39ca-1c4a-063445fc37ed" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.DELETE_Carts_Should_Delete_Cart_Successfully" computerName="ITTOFG-IS7-PC00" duration="00:00:00.2462003" startTime="2025-09-27T15:30:47.9808513-03:00" endTime="2025-09-27T15:30:47.9808516-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2fde06cc-d5f8-4451-9b6f-d120ceb0489f">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method526(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.DELETE_Carts_Should_Delete_Cart_Successfully() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 292&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method527(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method526(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ea574284-e04d-4463-89d9-e07b0bb36509" testId="82b95257-8c82-d5c4-6d06-eb3020d573c1" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Invalid_UserId" computerName="ITTOFG-IS7-PC00" duration="00:00:00.0809359" startTime="2025-09-27T15:30:48.5240508-03:00" endTime="2025-09-27T15:30:48.5240511-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea574284-e04d-4463-89d9-e07b0bb36509">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method614(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Invalid_UserId() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 398&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method615(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method614(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="874aed70-2cec-4ea2-9deb-7dce8c1294c7" testId="6b5ada90-bf9f-871e-a098-959db9164d8e" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_NotFound_For_NonExistent_Cart" computerName="ITTOFG-IS7-PC00" duration="00:00:00.1080771" startTime="2025-09-27T15:30:48.0872758-03:00" endTime="2025-09-27T15:30:48.0872767-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="874aed70-2cec-4ea2-9deb-7dce8c1294c7" />
+    <UnitTestResult executionId="91f31df0-9672-4033-801d-1982d004c24d" testId="280c6dc9-e23a-73ac-1544-054a7b96c7c6" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart" computerName="ITTOFG-IS7-PC00" duration="00:00:00.2169238" startTime="2025-09-27T15:30:48.7419834-03:00" endTime="2025-09-27T15:30:48.7419837-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91f31df0-9672-4033-801d-1982d004c24d">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+UpdateCartRequest -&gt; UpdateCartCommand&#xD;
+Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.UpdateCartRequest -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartCommand&#xD;
+&#xD;
+Type Map configuration:&#xD;
+UpdateCartRequest -&gt; UpdateCartCommand&#xD;
+Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.UpdateCartRequest -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartCommand&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CartItemDto -&gt; UpdateCartItemRequest&#xD;
+Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.CartItemDto -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartItemRequest</Message>
+          <StackTrace>   at lambda_method654(Closure, Object, UpdateCartCommand, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.UpdateCart(Guid id, UpdateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 140&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 263&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method655(Closure, CartItemDto, UpdateCartItemRequest, ResolutionContext)&#xD;
+   at lambda_method654(Closure, Object, UpdateCartCommand, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8bafeece-64c5-4dc7-8ca9-2a291e2e64f8" testId="3e69eb89-2cc5-0407-427c-98545b309bad" testName="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Cart_Successfully" computerName="ITTOFG-IS7-PC00" duration="00:00:00.2127295" startTime="2025-09-27T15:30:49.2198876-03:00" endTime="2025-09-27T15:30:49.2198879-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8bafeece-64c5-4dc7-8ca9-2a291e2e64f8">
+      <Output>
+        <ErrorInfo>
+          <Message>AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Type Map configuration:&#xD;
+CreateCartResult -&gt; CartDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+&#xD;
+Destination Member:&#xD;
+Products&#xD;
+&#xD;
+---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+&#xD;
+Mapping types:&#xD;
+CreateCartItemResult -&gt; CartItemDto&#xD;
+Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto</Message>
+          <StackTrace>   at lambda_method727(Closure, Object, CartDto, ResolutionContext)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs:line 119&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+   at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context) in D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs:line 21&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Cart_Successfully() in D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs:line 140&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at lambda_method728(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+   at lambda_method727(Closure, Object, CartDto, ResolutionContext)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Paginated_Results" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="5fe0d35d-9ef9-07f6-5ed5-07e80f1a7923">
+      <Execution id="24d10f36-20d9-4075-adb5-3fbc980615ac" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="GET_Carts_Should_Return_Paginated_Results" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Create_Cart_Successfully" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="3a136a98-ef27-1437-0506-5ce0f520d4ed">
+      <Execution id="4ca1ae36-5892-4647-b2ae-823de0a797cf" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="POST_Carts_Should_Create_Cart_Successfully" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Cart_Successfully" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="3e69eb89-2cc5-0407-427c-98545b309bad">
+      <Execution id="8bafeece-64c5-4dc7-8ca9-2a291e2e64f8" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="GET_Carts_Should_Return_Cart_Successfully" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_NotFound_For_NonExistent_Cart" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="6b5ada90-bf9f-871e-a098-959db9164d8e">
+      <Execution id="874aed70-2cec-4ea2-9deb-7dce8c1294c7" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="GET_Carts_Should_Return_NotFound_For_NonExistent_Cart" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Empty_Products" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="7a35f885-b34b-3cfb-33a3-8bbd5e5fa00e">
+      <Execution id="7482da2b-8388-4fea-8bd2-8d4b5d6bc141" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="POST_Carts_Should_Return_BadRequest_For_Empty_Products" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Invalid_UserId" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="82b95257-8c82-d5c4-6d06-eb3020d573c1">
+      <Execution id="ea574284-e04d-4463-89d9-e07b0bb36509" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="POST_Carts_Should_Return_BadRequest_For_Invalid_UserId" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="280c6dc9-e23a-73ac-1544-054a7b96c7c6">
+      <Execution id="91f31df0-9672-4033-801d-1982d004c24d" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.DELETE_Carts_Should_Delete_Cart_Successfully" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="b09782d6-bdaa-39ca-1c4a-063445fc37ed">
+      <Execution id="2fde06cc-d5f8-4451-9b6f-d120ceb0489f" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="DELETE_Carts_Should_Delete_Cart_Successfully" />
+    </UnitTest>
+    <UnitTest name="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Update_Cart_Successfully" storage="d:\ambev\backend\tests\ambev.developerevaluation.functional\bin\debug\net8.0\ambev.developerevaluation.functional.dll" id="ce2e9040-1c5b-6f15-b97c-da9d0b370600">
+      <Execution id="337b468c-905a-4100-96ae-8c0eb64377f1" />
+      <TestMethod codeBase="D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\bin\Debug\net8.0\Ambev.DeveloperEvaluation.Functional.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests" name="PUT_Carts_Should_Update_Cart_Successfully" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="7a35f885-b34b-3cfb-33a3-8bbd5e5fa00e" executionId="7482da2b-8388-4fea-8bd2-8d4b5d6bc141" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce2e9040-1c5b-6f15-b97c-da9d0b370600" executionId="337b468c-905a-4100-96ae-8c0eb64377f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a136a98-ef27-1437-0506-5ce0f520d4ed" executionId="4ca1ae36-5892-4647-b2ae-823de0a797cf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5fe0d35d-9ef9-07f6-5ed5-07e80f1a7923" executionId="24d10f36-20d9-4075-adb5-3fbc980615ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b09782d6-bdaa-39ca-1c4a-063445fc37ed" executionId="2fde06cc-d5f8-4451-9b6f-d120ceb0489f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82b95257-8c82-d5c4-6d06-eb3020d573c1" executionId="ea574284-e04d-4463-89d9-e07b0bb36509" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6b5ada90-bf9f-871e-a098-959db9164d8e" executionId="874aed70-2cec-4ea2-9deb-7dce8c1294c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="280c6dc9-e23a-73ac-1544-054a7b96c7c6" executionId="91f31df0-9672-4033-801d-1982d004c24d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3e69eb89-2cc5-0407-427c-98545b309bad" executionId="8bafeece-64c5-4dc7-8ca9-2a291e2e64f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados que não estão em uma lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos os resultados carregados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="9" executed="9" passed="1" failed="8" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.20)&#xD;
+[xUnit.net 00:00:00.08]   Discovering: Ambev.DeveloperEvaluation.Functional&#xD;
+[xUnit.net 00:00:00.11]   Discovered:  Ambev.DeveloperEvaluation.Functional&#xD;
+[xUnit.net 00:00:00.12]   Starting:    Ambev.DeveloperEvaluation.Functional&#xD;
+2025-09-27 15:30:46.733 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 0 entities to in-memory store.&#xD;
+2025-09-27 15:30:46.768 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:46.813 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:46.903 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 142&#xD;
+2025-09-27 15:30:46.937 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:46.951 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.484 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.493 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:47.510 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 557.2527ms&#xD;
+2025-09-27 15:30:47.512 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.514 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 612.6185ms&#xD;
+2025-09-27 15:30:47.532 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 290&#xD;
+2025-09-27 15:30:47.533 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.537 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.623 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.627 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:47.631 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 93.5282ms&#xD;
+2025-09-27 15:30:47.631 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.631 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 99.7947ms&#xD;
+2025-09-27 15:30:47.643 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:47.645 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.648 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.686 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.693 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 45.3077ms&#xD;
+2025-09-27 15:30:47.694 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.694 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 50.544ms&#xD;
+[xUnit.net 00:00:01.69]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:01.69]       &#xD;
+[xUnit.net 00:00:01.69]       Mapping types:&#xD;
+[xUnit.net 00:00:01.69]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:01.69]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:01.69]       &#xD;
+[xUnit.net 00:00:01.69]       Type Map configuration:&#xD;
+[xUnit.net 00:00:01.69]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:01.69]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:01.69]       &#xD;
+[xUnit.net 00:00:01.69]       Destination Member:&#xD;
+[xUnit.net 00:00:01.69]       Products&#xD;
+[xUnit.net 00:00:01.69]       &#xD;
+[xUnit.net 00:00:01.69]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:01.69]       &#xD;
+[xUnit.net 00:00:01.69]       Mapping types:&#xD;
+[xUnit.net 00:00:01.69]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:01.69]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:01.69]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.69]            at lambda_method487(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:01.69]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:01.69]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:01.69]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:01.69]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.69]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.69]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:01.69]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(103,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Create_Cart_Successfully()&#xD;
+[xUnit.net 00:00:01.69]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.69]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:01.69]            at lambda_method488(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:01.69]            at lambda_method487(Closure, Object, CartDto, ResolutionContext)&#xD;
+2025-09-27 15:30:47.747 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:47.767 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:47.778 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 143&#xD;
+2025-09-27 15:30:47.782 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.785 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.928 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.930 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:47.931 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 145.6375ms&#xD;
+2025-09-27 15:30:47.932 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.932 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 153.3163ms&#xD;
+2025-09-27 15:30:47.935 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 304&#xD;
+2025-09-27 15:30:47.936 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.939 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.944 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.947 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:47.948 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 8.4564ms&#xD;
+2025-09-27 15:30:47.948 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.948 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 12.9747ms&#xD;
+2025-09-27 15:30:47.949 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:47.951 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.955 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:47.961 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:47.972 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 17.4823ms&#xD;
+2025-09-27 15:30:47.973 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:47.973 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 24.1273ms&#xD;
+[xUnit.net 00:00:01.94]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:01.94]       &#xD;
+[xUnit.net 00:00:01.94]       Mapping types:&#xD;
+[xUnit.net 00:00:01.94]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:01.94]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:01.94]       &#xD;
+[xUnit.net 00:00:01.94]       Type Map configuration:&#xD;
+[xUnit.net 00:00:01.94]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:01.94]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:01.94]       &#xD;
+[xUnit.net 00:00:01.94]       Destination Member:&#xD;
+[xUnit.net 00:00:01.94]       Products&#xD;
+[xUnit.net 00:00:01.94]       &#xD;
+[xUnit.net 00:00:01.94]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:01.94]       &#xD;
+[xUnit.net 00:00:01.94]       Mapping types:&#xD;
+[xUnit.net 00:00:01.94]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:01.94]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:01.94]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.94]            at lambda_method526(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:01.94]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:01.94]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:01.94]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:01.94]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.94]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:01.94]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:01.94]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(292,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.DELETE_Carts_Should_Delete_Cart_Successfully()&#xD;
+[xUnit.net 00:00:01.94]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:01.94]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:01.94]            at lambda_method527(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:01.94]            at lambda_method526(Closure, Object, CartDto, ResolutionContext)&#xD;
+2025-09-27 15:30:47.995 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:48.008 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:48.013 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost/api/carts/e4ba90ea-5006-4b91-89f3-1916ccfba923 - null null&#xD;
+2025-09-27 15:30:48.014 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.GetCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.018 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "GetCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCart(System.Guid, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.079 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing NotFoundObjectResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponse'.&#xD;
+2025-09-27 15:30:48.080 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.GetCart (Ambev.DeveloperEvaluation.WebApi) in 61.8195ms&#xD;
+2025-09-27 15:30:48.080 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.GetCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.080 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost/api/carts/e4ba90ea-5006-4b91-89f3-1916ccfba923 - 404 null application/json; charset=utf-8 67.3441ms&#xD;
+2025-09-27 15:30:48.096 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:48.107 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:48.116 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 137&#xD;
+2025-09-27 15:30:48.117 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.121 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.265 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.269 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.271 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 149.8477ms&#xD;
+2025-09-27 15:30:48.271 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.271 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 155.5265ms&#xD;
+2025-09-27 15:30:48.274 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 125&#xD;
+2025-09-27 15:30:48.275 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.275 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.403 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.403 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.404 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 128.6241ms&#xD;
+2025-09-27 15:30:48.404 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.404 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 130.1982ms&#xD;
+2025-09-27 15:30:48.408 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 305&#xD;
+2025-09-27 15:30:48.410 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.413 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.417 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.421 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.422 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 9.5626ms&#xD;
+2025-09-27 15:30:48.422 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.423 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 14.4997ms&#xD;
+2025-09-27 15:30:48.423 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:48.423 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.426 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.432 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.436 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 9.2966ms&#xD;
+2025-09-27 15:30:48.436 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.436 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 13.1484ms&#xD;
+[xUnit.net 00:00:02.40]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:02.40]       &#xD;
+[xUnit.net 00:00:02.40]       Mapping types:&#xD;
+[xUnit.net 00:00:02.40]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:02.40]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:02.40]       &#xD;
+[xUnit.net 00:00:02.40]       Type Map configuration:&#xD;
+[xUnit.net 00:00:02.40]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:02.40]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:02.40]       &#xD;
+[xUnit.net 00:00:02.40]       Destination Member:&#xD;
+[xUnit.net 00:00:02.40]       Products&#xD;
+[xUnit.net 00:00:02.40]       &#xD;
+[xUnit.net 00:00:02.40]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:02.40]       &#xD;
+[xUnit.net 00:00:02.40]       Mapping types:&#xD;
+[xUnit.net 00:00:02.40]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:02.40]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:02.40]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.40]            at lambda_method589(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.40]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:02.40]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.40]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.40]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.40]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.40]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:02.40]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(338,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Paginated_Results()&#xD;
+[xUnit.net 00:00:02.40]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.40]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:02.40]            at lambda_method590(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.40]            at lambda_method589(Closure, Object, CartDto, ResolutionContext)&#xD;
+2025-09-27 15:30:48.459 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:48.472 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:48.480 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 293&#xD;
+2025-09-27 15:30:48.481 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.484 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.496 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.499 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.505 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 16.0828ms&#xD;
+2025-09-27 15:30:48.505 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.505 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 25.4043ms&#xD;
+2025-09-27 15:30:48.507 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:48.508 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.510 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.515 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.519 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 8.5879ms&#xD;
+2025-09-27 15:30:48.519 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.519 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 12.4032ms&#xD;
+[xUnit.net 00:00:02.48]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:02.48]       &#xD;
+[xUnit.net 00:00:02.48]       Mapping types:&#xD;
+[xUnit.net 00:00:02.48]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:02.48]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:02.48]       &#xD;
+[xUnit.net 00:00:02.48]       Type Map configuration:&#xD;
+[xUnit.net 00:00:02.48]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:02.48]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:02.48]       &#xD;
+[xUnit.net 00:00:02.48]       Destination Member:&#xD;
+[xUnit.net 00:00:02.48]       Products&#xD;
+[xUnit.net 00:00:02.48]       &#xD;
+[xUnit.net 00:00:02.48]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:02.48]       &#xD;
+[xUnit.net 00:00:02.48]       Mapping types:&#xD;
+[xUnit.net 00:00:02.48]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:02.48]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:02.48]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.48]            at lambda_method614(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.48]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:02.48]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.48]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.48]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.48]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.48]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:02.48]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(398,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Invalid_UserId()&#xD;
+[xUnit.net 00:00:02.48]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.48]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:02.48]            at lambda_method615(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.48]            at lambda_method614(Closure, Object, CartDto, ResolutionContext)&#xD;
+2025-09-27 15:30:48.532 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:48.543 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:48.553 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 131&#xD;
+2025-09-27 15:30:48.554 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.557 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.703 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.707 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.708 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 150.7273ms&#xD;
+2025-09-27 15:30:48.708 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.708 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 155.7686ms&#xD;
+2025-09-27 15:30:48.712 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 298&#xD;
+2025-09-27 15:30:48.713 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.715 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.720 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.723 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.724 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 8.9952ms&#xD;
+2025-09-27 15:30:48.724 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.724 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 12.8777ms&#xD;
+2025-09-27 15:30:48.727 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 PUT http://localhost/api/carts/15ed463b-1126-427d-aabb-eecfa8d66f66 - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:48.729 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.UpdateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.731 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "UpdateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateCart(System.Guid, Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.UpdateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.737 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.UpdateCart (Ambev.DeveloperEvaluation.WebApi) in 5.7973ms&#xD;
+2025-09-27 15:30:48.737 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.UpdateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.738 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 PUT http://localhost/api/carts/15ed463b-1126-427d-aabb-eecfa8d66f66 - 200 null null 10.4041ms&#xD;
+[xUnit.net 00:00:02.70]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:02.70]       &#xD;
+[xUnit.net 00:00:02.70]       Mapping types:&#xD;
+[xUnit.net 00:00:02.70]       UpdateCartRequest -&gt; UpdateCartCommand&#xD;
+[xUnit.net 00:00:02.70]       Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.UpdateCartRequest -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartCommand&#xD;
+[xUnit.net 00:00:02.70]       &#xD;
+[xUnit.net 00:00:02.70]       Type Map configuration:&#xD;
+[xUnit.net 00:00:02.70]       UpdateCartRequest -&gt; UpdateCartCommand&#xD;
+[xUnit.net 00:00:02.70]       Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.UpdateCartRequest -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartCommand&#xD;
+[xUnit.net 00:00:02.70]       &#xD;
+[xUnit.net 00:00:02.70]       Destination Member:&#xD;
+[xUnit.net 00:00:02.70]       Products&#xD;
+[xUnit.net 00:00:02.70]       &#xD;
+[xUnit.net 00:00:02.70]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:02.70]       &#xD;
+[xUnit.net 00:00:02.70]       Mapping types:&#xD;
+[xUnit.net 00:00:02.70]       CartItemDto -&gt; UpdateCartItemRequest&#xD;
+[xUnit.net 00:00:02.70]       Ambev.DeveloperEvaluation.WebApi.Features.Carts.UpdateCart.CartItemDto -&gt; Ambev.DeveloperEvaluation.Application.Carts.UpdateCart.UpdateCartItemRequest&#xD;
+[xUnit.net 00:00:02.70]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.70]            at lambda_method654(Closure, Object, UpdateCartCommand, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.70]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(140,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.UpdateCart(Guid id, UpdateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:02.70]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.70]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.70]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.70]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.70]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:02.70]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(263,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart()&#xD;
+[xUnit.net 00:00:02.70]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.70]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:02.70]            at lambda_method655(Closure, CartItemDto, UpdateCartItemRequest, ResolutionContext)&#xD;
+[xUnit.net 00:00:02.70]            at lambda_method654(Closure, Object, UpdateCartCommand, ResolutionContext)&#xD;
+2025-09-27 15:30:48.765 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:48.777 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:48.786 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 127&#xD;
+2025-09-27 15:30:48.788 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.790 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.930 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.933 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.935 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 144.1553ms&#xD;
+2025-09-27 15:30:48.935 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.935 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 148.9254ms&#xD;
+2025-09-27 15:30:48.936 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 101&#xD;
+2025-09-27 15:30:48.938 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.944 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:48.949 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:48.953 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:48.957 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 13.0687ms&#xD;
+2025-09-27 15:30:48.957 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:48.958 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 201 null application/json; charset=utf-8 21.2444ms&#xD;
+[xUnit.net 00:00:02.96]       Expected response.StatusCode to be HttpStatusCode.BadRequest {value: 400}, but found HttpStatusCode.Created {value: 201}.&#xD;
+[xUnit.net 00:00:02.96]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.XUnit2TestFramework.Throw(String message)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)&#xD;
+[xUnit.net 00:00:02.96]            at FluentAssertions.Primitives.EnumAssertions`2.Be(TEnum expected, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:02.96]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(373,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Empty_Products()&#xD;
+[xUnit.net 00:00:02.96]         --- End of stack trace from previous location ---&#xD;
+2025-09-27 15:30:49.014 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:49.026 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:49.040 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 130&#xD;
+2025-09-27 15:30:49.042 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.044 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.182 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.184 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:49.186 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 141.5848ms&#xD;
+2025-09-27 15:30:49.186 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.186 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 145.6384ms&#xD;
+2025-09-27 15:30:49.189 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 321&#xD;
+2025-09-27 15:30:49.190 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.192 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.196 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.199 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:49.200 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 7.209ms&#xD;
+2025-09-27 15:30:49.200 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.200 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 11.0058ms&#xD;
+2025-09-27 15:30:49.201 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:49.202 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.205 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.211 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.214 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 8.4726ms&#xD;
+2025-09-27 15:30:49.214 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.214 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 13.6533ms&#xD;
+[xUnit.net 00:00:03.18]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:03.18]       &#xD;
+[xUnit.net 00:00:03.18]       Mapping types:&#xD;
+[xUnit.net 00:00:03.18]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:03.18]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:03.18]       &#xD;
+[xUnit.net 00:00:03.18]       Type Map configuration:&#xD;
+[xUnit.net 00:00:03.18]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:03.18]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:03.18]       &#xD;
+[xUnit.net 00:00:03.18]       Destination Member:&#xD;
+[xUnit.net 00:00:03.18]       Products&#xD;
+[xUnit.net 00:00:03.18]       &#xD;
+[xUnit.net 00:00:03.18]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:03.18]       &#xD;
+[xUnit.net 00:00:03.18]       Mapping types:&#xD;
+[xUnit.net 00:00:03.18]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:03.18]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:03.18]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.18]            at lambda_method727(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:03.18]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:03.18]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:03.18]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:03.18]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.18]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.18]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:03.18]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(140,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Cart_Successfully()&#xD;
+[xUnit.net 00:00:03.18]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.18]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:03.18]            at lambda_method728(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:03.18]            at lambda_method727(Closure, Object, CartDto, ResolutionContext)&#xD;
+2025-09-27 15:30:49.234 -03:00 [INF] Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckService Health Check enabled at: '/health'&#xD;
+2025-09-27 15:30:49.244 -03:00 [INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+2025-09-27 15:30:49.253 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 123&#xD;
+2025-09-27 15:30:49.255 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.257 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.403 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.406 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Users.CreateUser.CreateUserResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:49.407 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi) in 149.4007ms&#xD;
+2025-09-27 15:30:49.407 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Users.UsersController.CreateUser (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.407 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 154.3208ms&#xD;
+2025-09-27 15:30:49.414 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 294&#xD;
+2025-09-27 15:30:49.415 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.418 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.424 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.426 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:49.427 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 8.4832ms&#xD;
+2025-09-27 15:30:49.427 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.427 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 12.8558ms&#xD;
+2025-09-27 15:30:49.429 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/products - application/json; charset=utf-8 238&#xD;
+2025-09-27 15:30:49.431 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.431 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateProduct(Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.432 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.433 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing CreatedResult, writing value of type 'Ambev.DeveloperEvaluation.WebApi.Common.ApiResponseWithData`1[[Ambev.DeveloperEvaluation.WebApi.Features.Products.CreateProduct.CreateProductResponse, Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.&#xD;
+2025-09-27 15:30:49.433 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi) in 1.8042ms&#xD;
+2025-09-27 15:30:49.433 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Products.ProductsController.CreateProduct (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.433 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/products - 201 null application/json; charset=utf-8 3.893ms&#xD;
+2025-09-27 15:30:49.434 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost/api/carts - application/json; charset=utf-8 166&#xD;
+2025-09-27 15:30:49.434 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.437 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "CreateCart", controller = "Carts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateCart(Ambev.DeveloperEvaluation.WebApi.Features.Carts.CreateCart.CreateCartRequest, System.Threading.CancellationToken) on controller Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController (Ambev.DeveloperEvaluation.WebApi).&#xD;
+2025-09-27 15:30:49.442 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 2 entities to in-memory store.&#xD;
+2025-09-27 15:30:49.445 -03:00 [INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi) in 7.8137ms&#xD;
+2025-09-27 15:30:49.445 -03:00 [INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart (Ambev.DeveloperEvaluation.WebApi)'&#xD;
+2025-09-27 15:30:49.445 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost/api/carts - 200 null null 11.4871ms&#xD;
+[xUnit.net 00:00:03.41]       AutoMapper.AutoMapperMappingException : Error mapping types.&#xD;
+[xUnit.net 00:00:03.41]       &#xD;
+[xUnit.net 00:00:03.41]       Mapping types:&#xD;
+[xUnit.net 00:00:03.41]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:03.41]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:03.41]       &#xD;
+[xUnit.net 00:00:03.41]       Type Map configuration:&#xD;
+[xUnit.net 00:00:03.41]       CreateCartResult -&gt; CartDto&#xD;
+[xUnit.net 00:00:03.41]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartDto&#xD;
+[xUnit.net 00:00:03.41]       &#xD;
+[xUnit.net 00:00:03.41]       Destination Member:&#xD;
+[xUnit.net 00:00:03.41]       Products&#xD;
+[xUnit.net 00:00:03.41]       &#xD;
+[xUnit.net 00:00:03.41]       ---- AutoMapper.AutoMapperMappingException : Missing type map configuration or unsupported mapping.&#xD;
+[xUnit.net 00:00:03.41]       &#xD;
+[xUnit.net 00:00:03.41]       Mapping types:&#xD;
+[xUnit.net 00:00:03.41]       CreateCartItemResult -&gt; CartItemDto&#xD;
+[xUnit.net 00:00:03.41]       Ambev.DeveloperEvaluation.Application.Carts.CreateCart.CreateCartItemResult -&gt; Ambev.DeveloperEvaluation.WebApi.Features.Carts.GetCarts.CartItemDto&#xD;
+[xUnit.net 00:00:03.41]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.41]            at lambda_method764(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:03.41]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Features\Carts\CartsController.cs(119,0): at Ambev.DeveloperEvaluation.WebApi.Features.Carts.CartsController.CreateCart(CreateCartRequest request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+[xUnit.net 00:00:03.41]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Logged|17_1(ResourceInvoker invoker)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Routing.EndpointMiddleware.&lt;Invoke&gt;g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:03.41]         D:\AMBEV\backend\src\Ambev.DeveloperEvaluation.WebApi\Middleware\ValidationExceptionMiddleware.cs(21,0): at Ambev.DeveloperEvaluation.WebApi.Middleware.ValidationExceptionMiddleware.InvokeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:03.41]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.CookieContainerHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.41]            at Microsoft.AspNetCore.Mvc.Testing.Handlers.RedirectHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:03.41]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:03.41]         D:\AMBEV\backend\tests\Ambev.DeveloperEvaluation.Functional\Controllers\CartsControllerTests.cs(195,0): at Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Update_Cart_Successfully()&#xD;
+[xUnit.net 00:00:03.41]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:03.41]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:03.41]            at lambda_method765(Closure, CreateCartItemResult, CartItemDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:03.41]            at lambda_method764(Closure, Object, CartDto, ResolutionContext)&#xD;
+[xUnit.net 00:00:03.41]   Finished:    Ambev.DeveloperEvaluation.Functional&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:47.7291535-03:00">
+        <Text>[xUnit.net 00:00:01.69]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Create_Cart_Successfully [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:47.9779482-03:00">
+        <Text>[xUnit.net 00:00:01.94]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.DELETE_Carts_Should_Delete_Cart_Successfully [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:48.4401607-03:00">
+        <Text>[xUnit.net 00:00:02.40]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Paginated_Results [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:48.5227614-03:00">
+        <Text>[xUnit.net 00:00:02.48]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Invalid_UserId [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:48.7410606-03:00">
+        <Text>[xUnit.net 00:00:02.70]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Return_NotFound_For_NonExistent_Cart [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:49.0034612-03:00">
+        <Text>[xUnit.net 00:00:02.96]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.POST_Carts_Should_Return_BadRequest_For_Empty_Products [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:49.2181785-03:00">
+        <Text>[xUnit.net 00:00:03.18]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.GET_Carts_Should_Return_Cart_Successfully [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="ITTOFG-IS7-PC00" outcome="Error" timestamp="2025-09-27T15:30:49.4481966-03:00">
+        <Text>[xUnit.net 00:00:03.41]     Ambev.DeveloperEvaluation.Functional.Controllers.CartsControllerTests.PUT_Carts_Should_Update_Cart_Successfully [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

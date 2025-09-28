@@ -1,0 +1,8 @@
+{
+  "Ambev.DeveloperEvaluation.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.Application",
+  "Ambev.DeveloperEvaluation.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.Common",
+  "Ambev.DeveloperEvaluation.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.Domain",
+  "Ambev.DeveloperEvaluation.IoC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.IoC",
+  "Ambev.DeveloperEvaluation.ORM, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.ORM",
+  "Ambev.DeveloperEvaluation.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\backend-evaluation-net8\\src\\Ambev.DeveloperEvaluation.WebApi"
+}

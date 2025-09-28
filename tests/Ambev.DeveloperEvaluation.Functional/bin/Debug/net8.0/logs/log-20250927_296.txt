@@ -1,0 +1,1 @@
+2025-09-27 17:31:00.199 -03:00 [INF] Microsoft.EntityFrameworkCore.Update Saved 1 entities to in-memory store.
